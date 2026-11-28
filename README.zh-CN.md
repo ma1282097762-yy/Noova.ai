@@ -7,7 +7,7 @@
 
 在 Noova.ai 里，你可以从一句玩法描述开始，也可以带上一张角色参考图。工作台会根据玩法选择 Web 或 Godot 4，把创意做成一个可以在本机打开、继续编辑的游戏工程。
 
-**[下载项目源码（ZIP）](https://github.com/ma1282097762-yy/Noova.ai/archive/refs/heads/main.zip)** · [Mac 运行说明](#在-mac-上运行) · 项目维护者 [ma1282097762-yy](https://github.com/ma1282097762-yy)
+**[下载项目源码（ZIP）](https://github.com/ma1282097762-yy/Noova.ai/archive/refs/heads/main.zip)** · [Mac 运行说明](#在-mac-上运行)
 
 ## 在工作台里做游戏
 
