@@ -7,6 +7,8 @@
 
 在 Noova.ai 里，你可以从一句玩法描述开始，也可以带上一张角色参考图。工作台会根据玩法选择 Web 或 Godot 4，把创意做成一个可以在本机打开、继续编辑的游戏工程。
 
+**[下载项目源码（ZIP）](https://github.com/ma1282097762-yy/Noova.ai/archive/refs/heads/main.zip)** · [Mac 运行说明](#在-mac-上运行) · 项目维护者 [ma1282097762-yy](https://github.com/ma1282097762-yy)
+
 ## 在工作台里做游戏
 
 | 环节 | 你可以做什么 |
@@ -20,7 +22,7 @@
 
 ## 在 Mac 上运行
 
-准备好 Node.js 22 和 npm，在仓库根目录运行以下命令。
+在 Mac 上安装 Node.js 22 和 npm。下载并解压上方的源码 ZIP，在终端进入解压后的项目文件夹，再运行以下命令。第二条命令会打开桌面窗口。
 
 ```sh
 npm ci

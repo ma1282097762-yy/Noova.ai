@@ -18,18 +18,10 @@ For larger features or behavior changes, open a proposal issue before investing 
 You need macOS, Node.js 22 LTS, npm, and a ChatGPT/Codex account for real Agent smoke tests.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Noova.ai.git
+git clone https://github.com/ma1282097762-yy/Noova.ai.git
 cd Noova.ai
 npm ci
 npm run dev
-```
-
-Keep your fork current without rewriting shared history:
-
-```bash
-git remote add upstream https://github.com/Innate-Labs/Noova.ai.git
-git fetch upstream
-git rebase upstream/main
 ```
 
 ## Project map
@@ -53,7 +45,7 @@ Run the full local gate before opening a pull request:
 npm run verify
 ```
 
-This runs both TypeScript configurations, 124 tests, and the production build. Run the isolated UI capture when changing the workbench:
+This runs both TypeScript configurations, the test suite, and the production build. Run the isolated UI capture when changing the workbench:
 
 ```bash
 npm run smoke:ui

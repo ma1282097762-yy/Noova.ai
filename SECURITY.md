@@ -8,9 +8,7 @@ Noova.ai is currently a developer preview without versioned public releases. Sec
 
 Please do not disclose a suspected vulnerability in a public issue, discussion or pull request.
 
-Use GitHub's private vulnerability reporting flow:
-
-<../../security/advisories/new>
+Check the [repository security page](https://github.com/ma1282097762-yy/Noova.ai/security) for available private reporting options.
 
 Include, when available:
 
