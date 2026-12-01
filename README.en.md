@@ -51,6 +51,18 @@ On subsequent launches, run `npm run dev` from the same folder.
 
 Open **Settings → Codex account** (设置 → Codex 账户) and sign in with your own account. Enter a game idea on the home screen to start. Image generation can use Codex ImageGen or an image service you configure. For Godot projects, install Godot 4 and the Web export templates matching your editor version.
 
+## What counts toward usage?
+
+Opening a finished game for a friend to play in the local preview uses no Codex generation quota by itself. Asking the studio to “make the jump feel lighter” starts another round of AI work.
+
+| Action | Where usage is counted |
+| --- | --- |
+| Submit an idea or request a change | Planning, implementation and review use the signed-in Codex account. A single request can involve several steps, and repairs after review or playtesting can add usage. There is no fixed amount per game. |
+| Generate images, audio or 3D assets | Codex ImageGen is subject to the signed-in account’s image generation access and limits. External services you configure apply their own account limits and billing rules. Regenerating an asset can call the service again. |
+| Inspect local files or preview a finished game | These actions do not request AI generation on their own. |
+
+To keep usage manageable, try one small level with the core mechanic first. Play it before adding characters, music or scenery. If only one asset needs another pass, retry it individually in the asset panel.
+
 ## Save and resume
 
 Game files live in the local workspace you chose when creating the project. Reopen Noova.ai under the same macOS user and select the game to keep editing or show its preview. Each user signs in and saves projects on their own computer. To move a game to another Mac, transfer its project files separately.
