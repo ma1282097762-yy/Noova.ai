@@ -6,6 +6,7 @@
 <p align="center"><strong>在 Mac 上，用自然语言制作、试玩和修改自己的游戏。</strong></p>
 
 <p align="center">
+  <a href="README.en.md" lang="en">English</a> ·
   <a href="https://github.com/ma1282097762-yy/Noova.ai/archive/refs/heads/main.zip">下载源码</a> ·
   <a href="#在-mac-上运行">Mac 运行说明</a> ·
   <a href="docs/ARCHITECTURE.md">架构文档</a>
@@ -33,6 +34,10 @@ Noova.ai 是一款 AI 游戏创作工作台。你可以带着一句玩法描述�
 ## 工作台里的制作伙伴
 
 在设置中可以选择经典制作人、苔光游侠或星铸工程师等工坊角色。制作过程中，它们会打字、画素材、检查和试玩。想知道这一轮具体改了什么，可以打开右侧文件树查看工程文件，再对照试玩截图决定下一步。
+
+| 经典工坊 | 星铸工坊 |
+| :---: | :---: |
+| ![木制工作台、桌面地图和试玩街机](docs/images/classic-workshop.png) | ![蓝色机械间里的设计图和星图台](docs/images/starforge-workshop.png) |
 
 ## 在 Mac 上运行
 
